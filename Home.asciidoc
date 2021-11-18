@@ -7,9 +7,11 @@
 The DEW pipeline is a one command line solution that aligns reads, corrects expression biases (eXpress), TMM normalizes (edgeR) and produces FPKM values that are then visualized with pretty ggplot graphics.
 
 .Example graphs
-* link:gene_coverage.html[Coverage across the gene]
-* link:library_expression.html[Expression comparison between libraries]
-* link:example/index.html[HTML5 powered graphs for browsers]
+
+https://github.com/alpapan/DEW/wiki/
+* link:Gene-coverage[Coverage across the gene]
+* link:Library-expression[Expression comparison between libraries]
+
 
 == Graphical User Interface
 
