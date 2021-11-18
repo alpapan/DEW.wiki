@@ -8,7 +8,6 @@ The DEW pipeline is a one command line solution that aligns reads, corrects expr
 
 .Example graphs
 
-https://github.com/alpapan/DEW/wiki/
 * link:Gene-coverage[Coverage across the gene]
 * link:Library-expression[Expression comparison between libraries]
 
